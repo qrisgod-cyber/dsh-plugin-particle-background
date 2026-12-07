@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "粒子背景动画",
+    "description": "将空白首页背景替换为「点和线连接」Canvas 粒子动画；颜色自适应主题，系统开启减弱动态效果时呈现静态一帧。",
+    "detail": "docs/DETAIL.md"
+  }
+}

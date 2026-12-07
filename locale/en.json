@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Particle background",
+    "description": "Replaces the blank home background with the points-and-lines canvas particle animation; theme-adaptive ink, static single frame under reduced motion.",
+    "detail": "docs/DETAIL.md"
+  }
+}

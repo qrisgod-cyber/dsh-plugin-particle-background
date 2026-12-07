@@ -1,0 +1,3 @@
+- insert:
+    - id: particle-background
+      name: '@local/particle-background'
