@@ -10,6 +10,10 @@ nearby particles away.
 
 ![icon](icon.svg)
 
+![screenshot](assets/screenshot.png)
+
+*Running on the DeepSeek Harness blank home · 在 DeepSeek Harness 空白首页运行的效果*
+
 ## Demo · 演示
 
 ![demo](assets/demo.mp4)
