@@ -8,8 +8,6 @@ nearby particles away.
 一个 DeepSeek Harness 装饰插件：把空白首页背景换成经典的「点和线连接」Canvas 粒子动画——粒子缓慢
 漂移，邻近粒子之间按距离画出透明度与粗细渐变的连线，鼠标划过会推开附近的粒子。
 
-![icon](icon.svg)
-
 ![screenshot](assets/screenshot.png)
 
 *Running on the DeepSeek Harness blank home · 在 DeepSeek Harness 空白首页运行的效果*
